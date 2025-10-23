@@ -1,0 +1,119 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="todolist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+   
+    <title>Document</title>
+ </head>
+<body>
+  <div class="wrapper">
+   <div class="sidebar">
+     <div class="user">
+        <img id="user-img" src="téléchargement (13).jfif" alt="" >
+
+     </div>
+     <ul class="sections">
+     <li class="section"><a href="#"> Capsules</a></li>
+     <li class="section"><a href="#">Journal</a></li>
+     <li class="section"><a href="#">ToDo</a></li>
+     <li class="section"><a href="#">Memories</a></li>
+     </ul>
+     <div class="logout">
+        <a href="#">Logout</a>
+     </div>
+  </div>
+  <div class="seperater1"></div>
+  <div id="main">
+    <header>
+      <h3 id="welcomeText">hello user unknown</h3>
+      <div id="profile">
+        <div class="seperater"></div>
+        <img id="profileImg" src="téléchargement (13).jfif">
+        <span id="profileName">lina</span>
+        <span id="fireIcon">🔥</span>
+      </div>
+    </header>
+    <!-------stats------>
+    <section id="stats">
+      <div class="writen-stats">
+       <div id="totalTasksBox" >Total Tasks <span id="totalTasks"style="color: blue;">122</span></div>
+       <div id="completedTasksBox">Completed Tasks <span id="completedTasks" style="color: rgb(21, 255, 0);">12</span></div>
+       <div id="notStartedBox">Not started <span id="notStarted" style="color: rgb(255, 166, 0);">134</span></div>
+       <div id="addedTodayBox">Tasks add today <span id="addedToday" style="color: rgb(217, 0, 255);">3</span></div>
+       
+      </div>
+       <div id="completionRing">
+        <span id="completingRate">Completing Rate</span>
+        <svg width="100" height="100">
+          <circle id="ringBg" cx="50" cy="50" r="45"></circle>
+          <circle id="ringProgress" cx="50" cy="50" r="45"></circle>
+        </svg>
+       </div>
+    </section>
+
+    <section id="tasks">
+      <!-- Example Card -->
+      <div class="task-card add" id="taskCard1">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+      <div class="task-card" id="taskCard1">
+        <div class="task-header">
+          <h3 class="task-title" id="taskTitle1">Completing the homework</h3>
+          <span class="task-date" id="taskDate1">Oct 18, 2025</span>
+        </div>
+        <div class="task-desc" id="taskDesc1">
+          Brief description of the to do list.
+        </div>
+        <div class="progress-bar" id="progressBar1">
+          <div class="progress-fill" id="progressFill1"></div>
+        </div>
+      </div>
+      <div class="task-card" id="taskCard1">
+        <div class="task-header">
+          <h3 class="task-title" id="taskTitle1">Completing the homework</h3>
+          <span class="task-date" id="taskDate1">Oct 18, 2025</span>
+        </div>
+        <div class="task-desc" id="taskDesc1">
+          Brief description of the to do list.
+        </div>
+        <div class="progress-bar" id="progressBar1">
+          <div class="progress-fill" id="progressFill1"></div>
+        </div>
+      </div>
+
+      <div class="task-card" id="taskCard2">
+        <div class="task-header">
+          <h3 class="task-title" id="taskTitle2">Doing the routines</h3>
+          <span class="task-date" id="taskDate2">Oct 19, 2025</span>
+        </div>
+        <div class="task-desc" id="taskDesc2">
+          Brief description of the to do list.
+        </div>
+        <div class="progress-bar" id="progressBar2">
+          <div class="progress-fill" id="progressFill2"></div>
+        </div>
+      </div>
+
+      <div class="task-card" id="taskCard3">
+        <div class="task-header">
+          <h3 class="task-title" id="taskTitle3">Reading the book</h3>
+          <span class="task-date" id="taskDate3">Oct 20, 2025</span>
+        </div>
+        <div class="task-desc" id="taskDesc3">
+          Brief description of the to do list.
+        </div>
+        <div class="progress-bar" id="progressBar3">
+          <div class="progress-fill" id="progressFill3"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  </div>
+</body>
+ </html>
